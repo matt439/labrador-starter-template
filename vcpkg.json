@@ -1,0 +1,25 @@
+{
+  "name": "mygame",
+  "version-string": "0.1.0",
+  "dependencies": [
+    {
+      "name": "sdl3",
+      "features": [
+        "vulkan"
+      ],
+      "platform": "windows | osx"
+    },
+    {
+      "name": "sdl3",
+      "features": [
+        "vulkan",
+        "alsa"
+      ],
+      "platform": "linux"
+    },
+    "doctest",
+    "lodepng",
+    "stb"
+  ],
+  "builtin-baseline": "d92484ed3c5020c6679d095ad3e5add907887b62"
+}
